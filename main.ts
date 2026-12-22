@@ -38,4 +38,4 @@ mkdirSync(outputDir, { recursive: true });
 writeFileSync(join(outputDir, "entry.txt"), ENTRY + "\n", "utf8");
 
 console.log(ENTRY);
-console.log(`(${ENTRY.length} chars, Kevin has been notified)`);
+console.log(`(${ENTRY.length} chars, Kevin has been notified, evidence archived)`);
